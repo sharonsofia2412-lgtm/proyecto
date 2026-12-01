@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Redaction:ital,wght@0,400;0,700;1,400&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Redaction", serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* SECCIÓN INICIO */
+#inicio {
+    background: linear-gradient(rgba(231, 113, 202, 0.7), rgba(255, 255, 255, 0.75)), url(../assent/images.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+}
+
+#inicio .contenido header {
+    color: rgb(255, 255, 255);
+    background-color: rgb(254, 197, 244);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    top: 0;
+}
+
+#inicio .contenido header .contenido-header {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+#inicio .contenido header .contenido-header h1 {
+    font-size: 20px;
+    margin: 0;
+    color: rgb(255, 255, 255);
+}
+
+#inicio .contenido header .contenido-header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+#inicio .contenido header .contenido-header nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    margin: 0 12px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+
+#inicio .contenido header .contenido-header nav ul li a:hover {
+    color: rgb(240, 11, 191);
+}
+
+#inicio .contenido .presentacion {
+    max-width: 1100px;
+    height: 100vh;
+    margin: auto;
+    color: rgb(252, 253, 253);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#inicio .contenido .presentacion .bienvenida {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+/* SECCIÓN SOBRE MI */
+#sobreMi {
+    max-width: 1100px;
+    margin: auto;
+    padding: 100px 15px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+}
+
+#sobreMi .contenedor-foto {
+    max-width: 400px;
+    margin-right: 80px;
+}
+
+#sobreMi .contenedor-foto img {
+    padding: 20px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: rgb(254, 106, 237);
+}
+
+#sobreMi .sobreMi {
+    margin: 0 40px;
+}
+
+#sobreMi .sobreMi .titulo-seccion {
+    font-size: 22px;
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    text-decoration-color: rgb(255, 18, 216);
+    text-decoration-thickness: 5px;
+}
+
+#sobreMi .sobreMi h2 {
+    font-size: 34px;
+    font-weight: bold;
+    margin: 20px 0;
+    letter-spacing: 2px;
+    color: rgb(0, 0, 0);
+}
+
+#sobreMi .sobreMi h2 span {
+    color: rgb(247, 174, 239);
+}
+
+#sobreMi .sobreMi h3 {
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: rgb(0, 0, 0);
+}
+
+#sobreMi .sobreMi p {
+    font-size: 14px;
+    line-height: 25px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 12px;
+}
+
+#sobreMi .sobreMi a {
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(202, 74, 176);
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: 1px solid rgb(250, 2, 221);
+    margin-top: 30px;
+    transition: 0.5s;
+}
+
+#sobreMi .sobreMi a:hover {
+    background-color: rgb(249, 197, 246);
+    color: rgb(255, 0, 179);
+}
+
+/* SECCIÓN SERVICIOS */
+#Servicios {
+    padding: 100px 15px;
+    text-align: center;
+    background-color: aliceblue;
+}
+
+#Servicios .titulo-seccion {
+    font-size: 22px;
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    text-decoration-color: rgb(247, 161, 230);
+    text-decoration-thickness: 5px;
+}
+
+#Servicios .fila {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+#Servicios .fila .Servicios {
+    max-width: 340px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid rgb(253, 156, 246);
+    transition: 0.4s ease;
+}
+
+#Servicios .fila .Servicios:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(248, 31, 186, 0.35);
+}
+
+#Servicios .fila .Servicios .icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: rgb(255, 173, 252);
+    color: rgb(254, 254, 254);
+    font-size: 26px;
+    margin-bottom: 15px;
+    transition: 0.4s ease;
+}
+
+#Servicios .fila .Servicios:hover .icono {
+    background-color: rgb(255, 96, 223);
+    color: #ffffff;
+    transform: scale(1.08) rotate(-6deg);
+}
+
+#Servicios .fila .Servicios ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+#Servicios .fila .Servicios ul li {
+    background-color: aliceblue;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+}
