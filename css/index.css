@@ -238,3 +238,18 @@ html {
     border-radius: 12px;
     font-size: 13px;
 }
+
+#Servicios .fila .Servicio h4{
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+#Servicios .fila .Servicio .icono{
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: aliceblue;
+    padding: 20px;
+    margin-bottom: 25px;
+}
